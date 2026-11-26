@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "Help Request / Urgent Need",
+    "Rescue & Donation Effort",
+    "Missing / Displaced People",
+    "Damage & Casualty Report",
+    "Caution & Advice",
+    "Not Actionable"
+  ],
+  "sklearn_version": "1.6.1",
+  "best_ml_model": "SVM (Linear)"
+}

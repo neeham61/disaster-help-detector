@@ -1,0 +1,6 @@
+gradio==6.32.0
+transformers
+torch
+scikit-learn==1.6.1
+joblib
+numpy
