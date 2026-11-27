@@ -1,6 +1,5 @@
 """
 Disaster Help-Request Detector - Streamlit app (for Streamlit Community Cloud)
-
 Files needed in the GitHub repo (all in the main folder):
   app.py, requirements.txt, tfidf_logreg.pkl   (best_ml_model.pkl is optional)
 """
